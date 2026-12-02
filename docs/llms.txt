@@ -1,0 +1,47 @@
+# Awesome UI Component Libraries
+
+> Curated list of 303 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.
+
+Maintained on GitHub: https://github.com/nilkanthdesai76/awesome-ui-component-libraries. Machine-readable data: https://nilkanthdesai76.github.io/awesome-ui-component-libraries/libraries.json. Full list in one file: https://nilkanthdesai76.github.io/awesome-ui-component-libraries/llms-full.txt.
+
+Badges: free, freemium (free + paid Pro), paid, oss (open source), copy (copy-paste / CLI-owned source like shadcn/ui), anim (animation-focused).
+
+## Categories
+
+- [Featured — micro-interaction showpieces](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/featured/): 2 micro-interaction UI components; top picks: Hairline UI, SwiftPieces
+- [React — Animated & micro-interaction libraries](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react-animated/): 36 animated React component libraries; top picks: Magic UI, Aceternity UI, React Bits, Animate UI, Motion Primitives
+- [React — shadcn/ui ecosystem](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/shadcn-ui/): 28 shadcn/ui component libraries and add-ons; top picks: shadcn/ui, coss ui (formerly Origin UI), Kibo UI, Dice UI
+- [React — Complete component libraries & design systems](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react/): 19 React component libraries and design systems; top picks: MUI (Material UI), Mantine, HeroUI (formerly NextUI), Ant Design
+- [Headless / unstyled primitives](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/headless/): 8 headless UI component libraries; top picks: Radix Primitives, Base UI, React Aria Components, Ark UI
+- [Blocks, sections & templates](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/blocks/): 8 UI blocks and templates; top picks: shadcnblocks, Tailark, Launch UI
+- [Tailwind CSS & plain HTML/CSS (framework-agnostic)](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/tailwind-css/): 19 Tailwind CSS component libraries; top picks: daisyUI, Flowbite, Preline UI, HyperUI, Uiverse
+- [Vue & Nuxt](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/vue/): 11 Vue and Nuxt component libraries; top picks: shadcn-vue, Nuxt UI, Inspira UI, PrimeVue
+- [Svelte](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/svelte/): 7 Svelte component libraries; top picks: shadcn-svelte, Bits UI, Skeleton
+- [Angular](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/angular/): 7 Angular component libraries; top picks: Angular Material, spartan/ui, PrimeNG
+- [SolidJS](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/solidjs/): 5 SolidJS component libraries; top picks: Kobalte, solid-ui
+- [Web Components (any framework)](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/web-components/): 9 Web Components libraries; top picks: Web Awesome, Shoelace, Ionic
+- [iOS — SwiftUI](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/swiftui/): 12 SwiftUI component libraries; top picks: SwiftPieces, Pow, SwiftUIX, ComponentsKit
+- [Android & Kotlin — Jetpack Compose / Compose Multiplatform](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/jetpack-compose/): 10 Jetpack Compose component libraries; top picks: Material 3 for Compose, Compose Unstyled, Compose Cupertino, Haze
+- [Flutter](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/flutter/): 10 Flutter UI component libraries; top picks: shadcn_ui (flutter-shadcn-ui), Forui, flutter_animate
+- [React Native / Expo](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react-native/): 13 React Native UI component libraries; top picks: React Native Reusables, Tamagui, gluestack UI, Moti
+- [Rust](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/rust/): 8 Rust UI component libraries; top picks: shadcn-ui (Rust For Web), Dioxus Components, egui, Slint
+- [.NET — Blazor, MAUI, Avalonia, WPF](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/dotnet/): 9 Blazor and .NET UI component libraries; top picks: MudBlazor, Fluent UI Blazor, SukiUI
+- [Python](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/python/): 6 Python UI component libraries; top picks: NiceGUI, Reflex, Flet
+- [Go, PHP, Ruby, Elixir (server-rendered)](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/server-rendered/): 10 Go, Laravel, Rails and Phoenix UI component libraries; top picks: shadcn-templ (formerly templUI), Flux UI, RubyUI, SaladUI
+- [AI & chat interfaces](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/ai-chat/): 7 AI chat UI component libraries; top picks: AI Elements, assistant-ui, Prompt Kit
+- [Data, charts & tables](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/charts/): 11 chart and data table libraries; top picks: Recharts, Apache ECharts, TanStack Table
+- [Editors, canvases & niche components](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/editors/): 9 rich-text editor and canvas components; top picks: Tiptap UI Components, Plate, tldraw, React Flow
+- [Retro & stylised CSS](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/retro-css/): 9 retro and stylized CSS frameworks; top picks: 98.css, NES.css, React95
+- [Animation & motion engines](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/animation/): 8 animation libraries for UI; top picks: Motion, GSAP, Rive, Lottie
+- [Icons](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/icons/): 12 icon libraries; top picks: Lucide, Phosphor, Tabler Icons, Iconify
+- [Inspiration, galleries & other awesome lists](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/inspiration/): 10 UI inspiration galleries; top picks: Component Gallery, Mobbin, Refero
+
+## FAQ
+
+- **What is the best animated React component library?** For landing pages, Magic UI, Aceternity UI and React Bits are the most popular free options. For animation inside product UI, Animate UI, Motion Primitives and SmoothUI add motion to shadcn/ui-style controls. Hairline UI focuses on refined micro-interactions.
+- **What are the best SwiftUI component libraries?** SwiftPieces offers single-file animated SwiftUI components you copy into your project. Pow adds effects and transitions, SwiftUIX fills gaps in SwiftUI, and ComponentsKit provides a customisable component set.
+- **Is there a shadcn/ui for Vue, Svelte, Angular, Flutter or React Native?** Yes: shadcn-vue (Vue), shadcn-svelte (Svelte), spartan/ui and Zard UI (Angular), solid-ui (SolidJS), shadcn_ui and Forui (Flutter), React Native Reusables (React Native), RustForWeb shadcn-ui (Leptos/Yew), shadcn-templ (Go templ), RubyUI (Ruby) and SaladUI (Phoenix LiveView).
+- **What is a copy-paste component library?** Instead of installing a package, you copy each component's source into your project (often via a CLI such as `npx shadcn add`). You own and can edit the code. shadcn/ui popularised the model; entries marked 📋 in this list follow it.
+- **What are the best Jetpack Compose and Compose Multiplatform UI libraries?** Material 3 for Compose is the official set. Compose Unstyled and Composables UI give accessible unstyled or prestyled building blocks, Compose Cupertino provides iOS-style widgets, and Haze adds glass blur effects.
+- **What are the best headless UI libraries?** Radix Primitives, Base UI and React Aria Components for React; Ark UI and Zag.js across React, Vue, Solid and Svelte; Reka UI for Vue; Bits UI and Melt UI for Svelte; Kobalte for Solid.
+- **Which UI libraries are free and open source?** Most entries in this list are free and open source (🆓 📖). Libraries marked 💎 have a free core plus a paid Pro tier, and 💰 means paid.

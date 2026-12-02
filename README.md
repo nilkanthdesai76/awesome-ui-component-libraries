@@ -1,19 +1,52 @@
-# Awesome UI Component Libraries
+# Awesome UI Component Libraries [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of **303 UI component libraries, animated component collections, design systems and UI resources** across every major technology: React, Vue, Svelte, Angular, Solid, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby, Elixir, and more.
+> **Curated list of 303 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.**
 
-Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-interactions) and [SwiftPieces](https://swiftpieces.com/) (SwiftUI components). Every link was checked on 2026-12-02.
+🔎 **Searchable website:** [nilkanthdesai76.github.io/awesome-ui-component-libraries](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/) · 🤖 **For AI assistants:** [llms.txt](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/llms.txt) · 📦 **JSON:** [data/libraries.json](data/libraries.json)
+
+Whether you need **animated React components**, a **shadcn/ui alternative for Vue, Svelte, Angular, Flutter or React Native**, **SwiftUI components**, **Jetpack Compose UI libraries** or a full **design system**, this list collects the best options in one place. Last updated **2026-12-02**; every link is checked weekly.
 
 ### Legend
 
 | Badge | Meaning |
 |---|---|
 | 🆓 | Free |
-| 💎 | Free + paid Pro tier |
+| 💎 | Free + Pro |
 | 💰 | Paid |
 | 📖 | Open source |
-| 📋 | Copy-paste / CLI — you own the source (shadcn-style) |
-| ✨ | Animation / motion focused |
+| 📋 | Copy-paste — you own the source (shadcn-style) |
+| ✨ | Animated |
+
+## Quick picks
+
+| If you build with… | Start with |
+|---|---|
+| [React — Animated & micro-interaction libraries](#react--animated--micro-interaction-libraries) | [Magic UI](https://magicui.design/), [Aceternity UI](https://ui.aceternity.com/), [React Bits](https://reactbits.dev/), [Animate UI](https://animate-ui.com/), [Motion Primitives](https://motion-primitives.com/) |
+| [React — shadcn/ui ecosystem](#react--shadcnui-ecosystem) | [shadcn/ui](https://ui.shadcn.com/), [coss ui (formerly Origin UI)](https://coss.com/ui), [Kibo UI](https://www.kibo-ui.com/), [Dice UI](https://diceui.com/) |
+| [React — Complete component libraries & design systems](#react--complete-component-libraries--design-systems) | [MUI (Material UI)](https://mui.com/), [Mantine](https://mantine.dev/), [HeroUI (formerly NextUI)](https://heroui.com/), [Ant Design](https://ant.design/) |
+| [Headless / unstyled primitives](#headless--unstyled-primitives) | [Radix Primitives](https://www.radix-ui.com/primitives), [Base UI](https://base-ui.com/), [React Aria Components](https://react-aria.adobe.com/), [Ark UI](https://ark-ui.com/) |
+| [Blocks, sections & templates](#blocks-sections--templates) | [shadcnblocks](https://www.shadcnblocks.com/), [Tailark](https://tailark.com/), [Launch UI](https://www.launchuicomponents.com/) |
+| [Tailwind CSS & plain HTML/CSS (framework-agnostic)](#tailwind-css--plain-htmlcss-framework-agnostic) | [daisyUI](https://daisyui.com/), [Flowbite](https://flowbite.com/), [Preline UI](https://preline.co/), [HyperUI](https://www.hyperui.dev/), [Uiverse](https://uiverse.io/) |
+| [Vue & Nuxt](#vue--nuxt) | [shadcn-vue](https://www.shadcn-vue.com/), [Nuxt UI](https://ui.nuxt.com/), [Inspira UI](https://inspira-ui.com/), [PrimeVue](https://primevue.dev/) |
+| [Svelte](#svelte) | [shadcn-svelte](https://www.shadcn-svelte.com/), [Bits UI](https://www.bits-ui.com/), [Skeleton](https://www.skeleton.dev/) |
+| [Angular](#angular) | [Angular Material](https://material.angular.dev/), [spartan/ui](https://www.spartan.ng/), [PrimeNG](https://primeng.dev/) |
+| [SolidJS](#solidjs) | [Kobalte](https://kobalte.dev/), [solid-ui](https://www.solid-ui.com/) |
+| [Web Components (any framework)](#web-components-any-framework) | [Web Awesome](https://webawesome.com/), [Shoelace](https://shoelace.style/), [Ionic](https://ionicframework.com/docs/components) |
+| [iOS — SwiftUI](#ios--swiftui) | [SwiftPieces](https://swiftpieces.com/), [Pow](https://github.com/EmergeTools/Pow), [SwiftUIX](https://github.com/SwiftUIX/SwiftUIX), [ComponentsKit](https://github.com/componentskit/ComponentsKit) |
+| [Android & Kotlin — Jetpack Compose / Compose Multiplatform](#android--kotlin--jetpack-compose--compose-multiplatform) | [Material 3 for Compose](https://developer.android.com/develop/ui/compose/designsystems/material3), [Compose Unstyled](https://composeunstyled.com/), [Compose Cupertino](https://github.com/alexzhirkevich/compose-cupertino), [Haze](https://github.com/chrisbanes/haze) |
+| [Flutter](#flutter) | [shadcn_ui (flutter-shadcn-ui)](https://github.com/nank1ro/flutter-shadcn-ui), [Forui](https://forui.dev/), [flutter_animate](https://pub.dev/packages/flutter_animate) |
+| [React Native / Expo](#react-native--expo) | [React Native Reusables](https://reactnativereusables.com/), [Tamagui](https://tamagui.dev/), [gluestack UI](https://gluestack.io/), [Moti](https://moti.fyi/) |
+| [Rust](#rust) | [shadcn-ui (Rust For Web)](https://github.com/RustForWeb/shadcn-ui), [Dioxus Components](https://github.com/DioxusLabs/dioxus-components), [egui](https://www.egui.rs/), [Slint](https://slint.dev/) |
+| [.NET — Blazor, MAUI, Avalonia, WPF](#net--blazor-maui-avalonia-wpf) | [MudBlazor](https://mudblazor.com/), [Fluent UI Blazor](https://www.fluentui-blazor.net/), [SukiUI](https://github.com/kikipoulet/SukiUI) |
+| [Python](#python) | [NiceGUI](https://nicegui.io/), [Reflex](https://reflex.dev/), [Flet](https://flet.dev/) |
+| [Go, PHP, Ruby, Elixir (server-rendered)](#go-php-ruby-elixir-server-rendered) | [shadcn-templ (formerly templUI)](https://shadcn-templ.com/), [Flux UI](https://fluxui.dev/), [RubyUI](https://rubyui.com/), [SaladUI](https://salad-storybook.fly.dev/) |
+| [AI & chat interfaces](#ai--chat-interfaces) | [AI Elements](https://elements.ai-sdk.dev/), [assistant-ui](https://www.assistant-ui.com/), [Prompt Kit](https://www.prompt-kit.com/) |
+| [Data, charts & tables](#data-charts--tables) | [Recharts](https://recharts.github.io/), [Apache ECharts](https://echarts.apache.org/), [TanStack Table](https://tanstack.com/table) |
+| [Editors, canvases & niche components](#editors-canvases--niche-components) | [Tiptap UI Components](https://tiptap.dev/ui-components), [Plate](https://platejs.org/), [tldraw](https://tldraw.dev/), [React Flow](https://reactflow.dev/) |
+| [Retro & stylised CSS](#retro--stylised-css) | [98.css](https://jdan.github.io/98.css/), [NES.css](https://nostalgic-css.github.io/NES.css/), [React95](https://react95.io/) |
+| [Animation & motion engines](#animation--motion-engines) | [Motion](https://motion.dev/), [GSAP](https://gsap.com/), [Rive](https://rive.app/), [Lottie](https://lottie.airbnb.tech/) |
+| [Icons](#icons) | [Lucide](https://lucide.dev/), [Phosphor](https://phosphoricons.com/), [Tabler Icons](https://tabler.io/icons), [Iconify](https://iconify.design/) |
+| [Inspiration, galleries & other awesome lists](#inspiration-galleries--other-awesome-lists) | [Component Gallery](https://component.gallery/), [Mobbin](https://mobbin.com/), [Refero](https://refero.design/) |
 
 ## Contents
 
@@ -44,11 +77,14 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Animation & motion engines](#animation--motion-engines) (8)
 - [Icons](#icons) (12)
 - [Inspiration, galleries & other awesome lists](#inspiration-galleries--other-awesome-lists) (10)
+- [FAQ](#faq)
 
 ## Featured — micro-interaction showpieces
 
 - [Hairline UI](https://hairlineui.com/) — 265+ refined React micro-interaction components (lens bars, liquid tabs, slide to send, signature pad…). shadcn/ui-compatible, canvas-based charts. 💎 📋 ✨
 - [SwiftPieces](https://swiftpieces.com/components) — 120 single-file SwiftUI components with motion, haptics and Liquid Glass. Copy a file or `npx swiftpieces add`. 💎 📋 ✨
+
+<sub>[Browse micro-interaction UI components on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/featured/)</sub>
 
 ## React — Animated & micro-interaction libraries
 
@@ -89,6 +125,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Input OTP](https://input-otp.rodz.dev/) — Accessible one-time-password input. 🆓 📖
 - [React Wheel Picker](https://react-wheel-picker.chanhdai.com/) — iOS-style wheel picker for React. 🆓 📖
 
+<sub>[Browse animated React component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react-animated/)</sub>
+
 ## React — shadcn/ui ecosystem
 
 - [shadcn/ui](https://ui.shadcn.com/) — The copy-paste component system that started it all; also a registry protocol and CLI. 🆓 📖 📋
@@ -120,6 +158,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Supabase Library](https://supabase.com/library) — shadcn-based blocks for auth, storage and realtime, wired to Supabase. 🆓 📖 📋
 - [Awesome shadcn/ui](https://github.com/birobirobiro/awesome-shadcn-ui) — Huge curated list of shadcn-related projects. 🆓 📖
 
+<sub>[Browse shadcn/ui component libraries and add-ons on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/shadcn-ui/)</sub>
+
 ## React — Complete component libraries & design systems
 
 - [MUI (Material UI)](https://mui.com/) — The most popular Material Design implementation for React. 💎 📖
@@ -142,6 +182,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Grommet](https://v2.grommet.io/) — Accessible, responsive component library. 🆓 📖
 - [Tremor](https://www.tremor.so/) — Components for charts and dashboards. 🆓 📖 📋
 
+<sub>[Browse React component libraries and design systems on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react/)</sub>
+
 ## Headless / unstyled primitives
 
 - [Radix Primitives](https://www.radix-ui.com/primitives) — Unstyled, accessible React primitives. 🆓 📖
@@ -153,6 +195,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Ariakit](https://ariakit.com/) — Accessible low-level React components. 🆓 📖
 - [Floating UI](https://floating-ui.com/) — Positioning engine for tooltips, popovers and dropdowns. 🆓 📖
 
+<sub>[Browse headless UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/headless/)</sub>
+
 ## Blocks, sections & templates
 
 - [Tailwind Plus](https://tailwindcss.com/plus) — Official Tailwind components, blocks and templates. 💰
@@ -163,6 +207,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Mvpblocks](https://blocks.mvp-subha.me/) — Ready-made blocks to ship MVPs fast. 🆓 📖 📋
 - [Page UI](https://pageui.shipixen.com/) — Landing-page components for React. 🆓 📖 📋
 - [Efferd](https://efferd.com/) — Blocks and templates for modern sites. 💎 📋
+
+<sub>[Browse UI blocks and templates on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/blocks/)</sub>
 
 ## Tailwind CSS & plain HTML/CSS (framework-agnostic)
 
@@ -186,6 +232,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Bootstrap](https://getbootstrap.com/) — The classic HTML/CSS/JS component framework. 🆓 📖
 - [Bulma](https://bulma.io/) — Modern CSS framework based on Flexbox. 🆓 📖
 
+<sub>[Browse Tailwind CSS component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/tailwind-css/)</sub>
+
 ## Vue & Nuxt
 
 - [shadcn-vue](https://www.shadcn-vue.com/) — Vue port of shadcn/ui. 🆓 📖 📋
@@ -200,6 +248,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Element Plus](https://element-plus.org/) — Vue 3 desktop UI library. 🆓 📖
 - [Ant Design Vue](https://antdv.com/) — Ant Design for Vue. 🆓 📖
 
+<sub>[Browse Vue and Nuxt component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/vue/)</sub>
+
 ## Svelte
 
 - [shadcn-svelte](https://www.shadcn-svelte.com/) — Svelte port of shadcn/ui. 🆓 📖 📋
@@ -209,6 +259,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Flowbite Svelte](https://flowbite-svelte.com/) — Flowbite components for Svelte. 🆓 📖
 - [Svelte Animations](https://animation-svelte.vercel.app/) — Magic UI / Aceternity-style animated components for Svelte. 🆓 📖 📋 ✨
 - [Svelte UX](https://svelte-ux.techniq.dev/) — Large collection of Svelte components and utilities. 🆓 📖
+
+<sub>[Browse Svelte component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/svelte/)</sub>
 
 ## Angular
 
@@ -220,6 +272,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Taiga UI](https://taiga-ui.dev/) — Rich Angular UI kit. 🆓 📖
 - [Clarity](https://clarity.design/) — VMware's design system. 🆓 📖
 
+<sub>[Browse Angular component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/angular/)</sub>
+
 ## SolidJS
 
 - [Kobalte](https://kobalte.dev/) — Accessible headless components for Solid. 🆓 📖
@@ -227,6 +281,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [solid-ui](https://www.solid-ui.com/) — Port of shadcn/ui for Solid. 🆓 📖 📋
 - [shadcn-solid](https://shadcn-solid.com/) — Community shadcn/ui port for Solid. 🆓 📖 📋
 - [SUID](https://suid.dev/) — Material UI port for Solid. 🆓 📖
+
+<sub>[Browse SolidJS component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/solidjs/)</sub>
 
 ## Web Components (any framework)
 
@@ -239,6 +295,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Vaadin](https://vaadin.com/components) — Business-app web components. 💎 📖
 - [Lion](https://lion.js.org/) — White-label, accessible web components by ING. 🆓 📖
 - [Wired Elements](https://wiredjs.com/) — Hand-drawn sketchy web components. 🆓 📖
+
+<sub>[Browse Web Components libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/web-components/)</sub>
 
 ## iOS — SwiftUI
 
@@ -255,6 +313,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [ConfettiSwiftUI](https://github.com/simibac/ConfettiSwiftUI) — Confetti animations. 🆓 📖 ✨
 - [SwiftUI Introspect](https://github.com/siteline/swiftui-introspect) — Access the underlying UIKit/AppKit views. 🆓 📖
 
+<sub>[Browse SwiftUI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/swiftui/)</sub>
+
 ## Android & Kotlin — Jetpack Compose / Compose Multiplatform
 
 - [Material 3 for Compose](https://developer.android.com/develop/ui/compose/designsystems/material3) — Official Material 3 components. 🆓 📖
@@ -268,6 +328,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Miuix](https://github.com/YuKongA/Miuix) — Xiaomi HyperOS-style Compose Multiplatform UI. 🆓 📖
 - [Awesome Jetpack Compose](https://github.com/jetpack-compose/jetpack-compose-awesome) — Curated list of Compose libraries. 🆓 📖
 
+<sub>[Browse Jetpack Compose component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/jetpack-compose/)</sub>
+
 ## Flutter
 
 - [shadcn_ui (flutter-shadcn-ui)](https://github.com/nank1ro/flutter-shadcn-ui) — shadcn/ui ported to Flutter. 🆓 📖
@@ -280,6 +342,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [macos_ui](https://pub.dev/packages/macos_ui) — macOS-style widgets for Flutter. 🆓 📖
 - [Flutter Gems](https://fluttergems.dev/) — Curated directory of Flutter packages by category. 🆓
 - [Awesome Flutter](https://github.com/Solido/awesome-flutter) — Curated list of Flutter resources. 🆓 📖
+
+<sub>[Browse Flutter UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/flutter/)</sub>
 
 ## React Native / Expo
 
@@ -297,6 +361,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [AniUI](https://github.com/anishlp7/aniui) — shadcn-inspired components for Expo with NativeWind. 🆓 📖 📋
 - [Awesome React Native](https://github.com/jondot/awesome-react-native) — Curated list of RN resources. 🆓 📖
 
+<sub>[Browse React Native UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react-native/)</sub>
+
 ## Rust
 
 - [shadcn-ui (Rust For Web)](https://github.com/RustForWeb/shadcn-ui) — shadcn/ui ported to Leptos and Yew. 🆓 📖 📋
@@ -307,6 +373,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Iced](https://iced.rs/) — Cross-platform Elm-inspired GUI library. 🆓 📖
 - [Slint](https://slint.dev/) — Declarative GUI toolkit for embedded, desktop and web. 💎 📖
 - [Ratatui](https://ratatui.rs/) — Terminal UI library and widgets. 🆓 📖
+
+<sub>[Browse Rust UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/rust/)</sub>
 
 ## .NET — Blazor, MAUI, Avalonia, WPF
 
@@ -320,6 +388,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Material Design in XAML](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit) — Material Design for WPF. 🆓 📖
 - [.NET MAUI Community Toolkit](https://github.com/CommunityToolkit/Maui) — Extra controls and behaviours for MAUI. 🆓 📖
 
+<sub>[Browse Blazor and .NET UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/dotnet/)</sub>
+
 ## Python
 
 - [NiceGUI](https://nicegui.io/) — Python UI framework with Quasar-based components. 🆓 📖
@@ -328,6 +398,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Flet](https://flet.dev/) — Flutter-powered UI for Python. 🆓 📖
 - [Textual](https://textual.textualize.io/) — Modern TUI framework with a widget gallery. 🆓 📖
 - [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) — Modern-looking Tkinter widgets. 🆓 📖
+
+<sub>[Browse Python UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/python/)</sub>
 
 ## Go, PHP, Ruby, Elixir (server-rendered)
 
@@ -342,6 +414,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [SaladUI](https://salad-storybook.fly.dev/) — shadcn/ui port for Phoenix LiveView. 🆓 📖 📋
 - [Petal Components](https://petal.build/components) — Tailwind components for Phoenix. 🆓 📖
 
+<sub>[Browse Go, Laravel, Rails and Phoenix UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/server-rendered/)</sub>
+
 ## AI & chat interfaces
 
 - [AI Elements](https://elements.ai-sdk.dev/) — Vercel's shadcn-based components for AI apps (messages, reasoning, tools). 🆓 📖 📋
@@ -351,6 +425,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [LiveKit Agents UI](https://livekit.com/products/agents-ui) — Components for realtime voice/video AI agents. 🆓 📖
 - [CopilotKit](https://www.copilotkit.ai/) — In-app AI copilot components. 💎 📖
 - [Lobe UI](https://ui.lobehub.com/) — AI-focused React component library. 🆓 📖
+
+<sub>[Browse AI chat UI component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/ai-chat/)</sub>
 
 ## Data, charts & tables
 
@@ -366,6 +442,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [TanStack Table](https://tanstack.com/table) — Headless tables and datagrids. 🆓 📖
 - [AG Grid](https://www.ag-grid.com/) — Feature-rich data grid. 💎 📖
 
+<sub>[Browse chart and data table libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/charts/)</sub>
+
 ## Editors, canvases & niche components
 
 - [Tiptap UI Components](https://tiptap.dev/ui-components) — Rich-text editor UI components. 💎 📋
@@ -377,6 +455,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [React Flow](https://reactflow.dev/) — Node-based editors and diagrams. 💎 📖
 - [Schedule-X](https://schedule-x.dev/) — Event calendar & scheduler. 💎 📖
 - [Liveblocks UI](https://liveblocks.io/docs/api-reference/liveblocks-react-ui) — Ready-made comments and collaboration UI. 💎
+
+<sub>[Browse rich-text editor and canvas components on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/editors/)</sub>
 
 ## Retro & stylised CSS
 
@@ -390,6 +470,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Arwes](https://github.com/arwes/arwes) — Futuristic sci-fi UI framework. 🆓 📖 ✨
 - [augmented-ui](https://augmented-ui.com/) — Cyberpunk-style clipped borders in CSS. 🆓 📖
 
+<sub>[Browse retro and stylized CSS frameworks on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/retro-css/)</sub>
+
 ## Animation & motion engines
 
 - [Motion](https://motion.dev/) — Animation library for React, JS and Vue (formerly Framer Motion). 💎 📖 ✨
@@ -400,6 +482,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Lottie](https://lottie.airbnb.tech/) — After Effects animations on web, iOS, Android. 🆓 📖 ✨
 - [Rive](https://rive.app/) — Interactive, state-machine-driven vector animations for every platform. 💎 ✨
 - [React Three Fiber](https://r3f.docs.pmnd.rs/) — React renderer for Three.js. 🆓 📖 ✨
+
+<sub>[Browse animation libraries for UI on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/animation/)</sub>
 
 ## Icons
 
@@ -416,6 +500,8 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [Material Symbols](https://fonts.google.com/icons) — Google's variable icon font. 🆓 📖
 - [Lordicon](https://lordicon.com/) — Animated icons. 💎 ✨
 
+<sub>[Browse icon libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/icons/)</sub>
+
 ## Inspiration, galleries & other awesome lists
 
 - [Component Gallery](https://component.gallery/) — Components across 90+ real design systems. 🆓
@@ -429,9 +515,41 @@ Started from two gems: [Hairline UI](https://hairlineui.com/) (React micro-inter
 - [awesome-angular](https://github.com/PatrickJS/awesome-angular) — Curated Angular list. 🆓 📖
 - [awesome-ui-libraries](https://github.com/dalisoft/awesome-ui-libraries) — Curated UI libraries across frameworks. 🆓 📖
 
+<sub>[Browse UI inspiration galleries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/inspiration/)</sub>
+
+## FAQ
+
+### What is the best animated React component library?
+
+For landing pages, Magic UI, Aceternity UI and React Bits are the most popular free options. For animation inside product UI, Animate UI, Motion Primitives and SmoothUI add motion to shadcn/ui-style controls. Hairline UI focuses on refined micro-interactions.
+
+### What are the best SwiftUI component libraries?
+
+SwiftPieces offers single-file animated SwiftUI components you copy into your project. Pow adds effects and transitions, SwiftUIX fills gaps in SwiftUI, and ComponentsKit provides a customisable component set.
+
+### Is there a shadcn/ui for Vue, Svelte, Angular, Flutter or React Native?
+
+Yes: shadcn-vue (Vue), shadcn-svelte (Svelte), spartan/ui and Zard UI (Angular), solid-ui (SolidJS), shadcn_ui and Forui (Flutter), React Native Reusables (React Native), RustForWeb shadcn-ui (Leptos/Yew), shadcn-templ (Go templ), RubyUI (Ruby) and SaladUI (Phoenix LiveView).
+
+### What is a copy-paste component library?
+
+Instead of installing a package, you copy each component's source into your project (often via a CLI such as `npx shadcn add`). You own and can edit the code. shadcn/ui popularised the model; entries marked 📋 in this list follow it.
+
+### What are the best Jetpack Compose and Compose Multiplatform UI libraries?
+
+Material 3 for Compose is the official set. Compose Unstyled and Composables UI give accessible unstyled or prestyled building blocks, Compose Cupertino provides iOS-style widgets, and Haze adds glass blur effects.
+
+### What are the best headless UI libraries?
+
+Radix Primitives, Base UI and React Aria Components for React; Ark UI and Zag.js across React, Vue, Solid and Svelte; Reka UI for Vue; Bits UI and Melt UI for Svelte; Kobalte for Solid.
+
+### Which UI libraries are free and open source?
+
+Most entries in this list are free and open source (🆓 📖). Libraries marked 💎 have a free core plus a paid Pro tier, and 💰 means paid.
+
 ## Contributing
 
-Entries live in [`scripts/data.py`](scripts/data.py). Add one there, run `python3 scripts/build.py`, and open a PR. Links are checked weekly by the [link checker workflow](.github/workflows/links.yml).
+Entries live in [`scripts/data.py`](scripts/data.py). Add one there, run `python3 scripts/build.py` (regenerates this README, the JSON and the website), and open a pull request. ⭐ Star the repo if it helped you — it helps others find it.
 
 ## License
 

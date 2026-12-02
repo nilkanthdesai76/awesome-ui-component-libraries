@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Awesome UI Component Libraries"
+message: "If you reference this list, please cite it as below."
+type: dataset
+authors:
+  - name: "nilkanthdesai76"
+repository-code: "https://github.com/nilkanthdesai76/awesome-ui-component-libraries"
+url: "https://nilkanthdesai76.github.io/awesome-ui-component-libraries/"
+abstract: "Curated list of 303 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir."
+keywords: [ui-components, component-library, shadcn-ui, swiftui, jetpack-compose, flutter, react-native, design-system, animation]
+license: CC0-1.0
+date-released: "2026-12-02"
