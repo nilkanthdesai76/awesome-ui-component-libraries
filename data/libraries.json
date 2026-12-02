@@ -1,0 +1,3152 @@
+[
+  {
+    "section": "Featured — micro-interaction showpieces",
+    "name": "Hairline UI",
+    "url": "https://hairlineui.com/",
+    "description": "265+ refined React micro-interaction components (lens bars, liquid tabs, slide to send, signature pad…). shadcn/ui-compatible, canvas-based charts.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Featured — micro-interaction showpieces",
+    "name": "SwiftPieces",
+    "url": "https://swiftpieces.com/components",
+    "description": "120 single-file SwiftUI components with motion, haptics and Liquid Glass. Copy a file or `npx swiftpieces add`.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Magic UI",
+    "url": "https://magicui.design/",
+    "description": "150+ free animated components for landing pages, built on React, Tailwind and Motion.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Aceternity UI",
+    "url": "https://ui.aceternity.com/",
+    "description": "Eye-catching animated sections and effects (spotlights, beams, 3D cards).",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "React Bits",
+    "url": "https://reactbits.dev/",
+    "description": "Large collection of animated text, backgrounds and components, installable via the shadcn CLI or jsrepo.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Animate UI",
+    "url": "https://animate-ui.com/",
+    "description": "Animated versions of shadcn/ui primitives (dialogs, tabs, accordions, tooltips).",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Motion Primitives",
+    "url": "https://motion-primitives.com/",
+    "description": "Focused, composable transitions and micro-interactions built with Motion.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Cult UI",
+    "url": "https://www.cult-ui.com/",
+    "description": "Animated shadcn components plus AI patterns and blocks.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Kokonut UI",
+    "url": "https://kokonutui.com/",
+    "description": "Modern animated components with an accessibility focus.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "SmoothUI",
+    "url": "https://smoothui.dev/",
+    "description": "Polished animated components, blocks and templates using CSS and Motion.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Skiper UI",
+    "url": "https://skiper-ui.com/",
+    "description": "Uncommon, animation-heavy components on top of shadcn/ui.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Animata",
+    "url": "https://animata.design/",
+    "description": "Hand-crafted interaction animations and effects to copy-paste.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Eldora UI",
+    "url": "https://www.eldoraui.site/",
+    "description": "Animated components and templates on React, Tailwind and Motion.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Fancy Components",
+    "url": "https://www.fancycomponents.dev/",
+    "description": "Playful, experimental components and text effects.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "uselayouts",
+    "url": "https://uselayouts.com/",
+    "description": "Motion + Tailwind components (haptic buttons, 3D book, secret folder).",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "UI Layouts",
+    "url": "https://www.ui-layouts.com/",
+    "description": "Animated components, effects and design resources.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Cursify",
+    "url": "https://cursify.ui-layouts.com/",
+    "description": "Animated custom cursor effects for React.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "hover.dev",
+    "url": "https://www.hover.dev/",
+    "description": "Animated Tailwind + Motion components focused on hover and interaction.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "BadtzUI",
+    "url": "https://www.badtz-ui.com/",
+    "description": "Animated components and visual effects.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Rare UI",
+    "url": "https://www.rareui.com/",
+    "description": "shadcn-installable animated components.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "unlumen UI",
+    "url": "https://ui.unlumen.com/",
+    "description": "Playful, distinctive interaction components.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Hexta UI",
+    "url": "https://hextaui.com/",
+    "description": "Modern components and blocks with subtle motion.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Componentry",
+    "url": "https://componentry.dev/",
+    "description": "Animated React components built with Tailwind, TypeScript and Motion.",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Indie UI",
+    "url": "https://ui.indie-starter.dev/",
+    "description": "Animated components for indie products.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Devl",
+    "url": "https://www.devl.dev/",
+    "description": "Creative interactive components.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "PaceUI",
+    "url": "https://paceui.com/",
+    "description": "Animated components and blocks built with GSAP and Motion.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Luxe",
+    "url": "https://luxeui.com/",
+    "description": "Premium-feel animated components.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Watermelon UI",
+    "url": "https://ui.watermelon.sh/",
+    "description": "Animated components and blocks for product UIs.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Spectrum UI",
+    "url": "https://ui.spectrumhq.in/",
+    "description": "Animated shadcn-style components.",
+    "tags": [
+      "free",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Build UI Recipes",
+    "url": "https://buildui.com/recipes",
+    "description": "Recipes for interactive UI with Motion by Sam Selikoff & Ryan Toronto.",
+    "tags": [
+      "freemium",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "21st.dev",
+    "url": "https://21st.dev/",
+    "description": "Community marketplace/registry of React + Tailwind components, installable via shadcn CLI.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Number Flow",
+    "url": "https://number-flow.barvian.me/",
+    "description": "Animated number transitions (React, Vue, Svelte).",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Sonner",
+    "url": "https://sonner.emilkowal.ski/",
+    "description": "Opinionated, beautifully animated toast component.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Vaul",
+    "url": "https://vaul.emilkowal.ski/",
+    "description": "Unstyled drawer component with native-feeling drag.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "cmdk",
+    "url": "https://github.com/dip/cmdk",
+    "description": "Fast, composable command menu.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Swapy",
+    "url": "https://swapy.tahazsh.com/",
+    "description": "Framework-agnostic drag-to-swap layouts.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "Input OTP",
+    "url": "https://input-otp.rodz.dev/",
+    "description": "Accessible one-time-password input.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Animated & micro-interaction libraries",
+    "name": "React Wheel Picker",
+    "url": "https://react-wheel-picker.chanhdai.com/",
+    "description": "iOS-style wheel picker for React.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "shadcn/ui",
+    "url": "https://ui.shadcn.com/",
+    "description": "The copy-paste component system that started it all; also a registry protocol and CLI.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "shadcn Registry Directory",
+    "url": "https://ui.shadcn.com/docs/directory",
+    "description": "Official directory of third-party shadcn registries.",
+    "tags": [
+      "free"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "coss ui (formerly Origin UI)",
+    "url": "https://coss.com/ui",
+    "description": "Hundreds of polished application components and variants.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Kibo UI",
+    "url": "https://www.kibo-ui.com/",
+    "description": "Advanced composable components (kanban, gantt, editors) for shadcn.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Dice UI",
+    "url": "https://diceui.com/",
+    "description": "Accessible, polished app controls (sortable, tags input, mention…).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Intent UI",
+    "url": "https://intentui.com/",
+    "description": "Accessible components built on React Aria + Tailwind.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "ReUI",
+    "url": "https://reui.io/",
+    "description": "Components and blocks extending shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Shadcn Studio",
+    "url": "https://shadcnstudio.com/",
+    "description": "Components, blocks, themes and a theme generator.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "shadcn.io",
+    "url": "https://www.shadcn.io/",
+    "description": "Large collection of shadcn components, blocks and templates.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Shadcn Space",
+    "url": "https://shadcnspace.com/",
+    "description": "Components and blocks for shadcn projects.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "tweakcn",
+    "url": "https://tweakcn.com/",
+    "description": "Visual theme editor for shadcn/ui.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Myna UI",
+    "url": "https://mynaui.com/",
+    "description": "Components and icons for shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Jolly UI",
+    "url": "https://github.com/jolbol1/jolly-ui",
+    "description": "shadcn/ui-style components built on React Aria.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Neobrutalism Components",
+    "url": "https://neobrutalism.dev/",
+    "description": "Neobrutalist-styled shadcn components.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "8bitcn",
+    "url": "https://www.8bitcn.com/",
+    "description": "Retro 8-bit styled shadcn components.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Optics",
+    "url": "https://optics.agusmayol.com.ar/",
+    "description": "Design system layer on top of shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Stepperize",
+    "url": "https://stepperize.vercel.app/",
+    "description": "Type-safe stepper library with shadcn components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Emblor",
+    "url": "https://github.com/JaleelB/emblor",
+    "description": "Tag input component for shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Credenza",
+    "url": "https://github.com/redpangilinan/credenza",
+    "description": "Responsive dialog/drawer for shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "shadcn/ui expansions",
+    "url": "https://github.com/hsuanyi-chou/shadcn-ui-expansions",
+    "description": "Extra components (multi-select, datetime picker, loading button…).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "tablecn",
+    "url": "https://github.com/sadmann7/tablecn",
+    "description": "Server-side data table with filtering and sorting.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "OpenStatus data-table-filters",
+    "url": "https://github.com/openstatusHQ/data-table-filters",
+    "description": "Data table with advanced filter UI.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "mapcn",
+    "url": "https://www.mapcn.dev/",
+    "description": "Map components for shadcn.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "audio/ui",
+    "url": "https://www.audio-ui.dev/",
+    "description": "Audio-player and audio UI components.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Trophy UI",
+    "url": "https://ui.trophy.so/",
+    "description": "Gamification components (achievements, streaks, leaderboards).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "BillingSDK",
+    "url": "https://billingsdk.com/",
+    "description": "Pricing, subscription and billing UI components.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Supabase Library",
+    "url": "https://supabase.com/library",
+    "description": "shadcn-based blocks for auth, storage and realtime, wired to Supabase.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — shadcn/ui ecosystem",
+    "name": "Awesome shadcn/ui",
+    "url": "https://github.com/birobirobiro/awesome-shadcn-ui",
+    "description": "Huge curated list of shadcn-related projects.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "MUI (Material UI)",
+    "url": "https://mui.com/",
+    "description": "The most popular Material Design implementation for React.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Mantine",
+    "url": "https://mantine.dev/",
+    "description": "100+ components and 50+ hooks, fully featured.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Chakra UI",
+    "url": "https://chakra-ui.com/",
+    "description": "Accessible, themeable component library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "HeroUI (formerly NextUI)",
+    "url": "https://heroui.com/",
+    "description": "Beautiful Tailwind-based components with built-in motion.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Ant Design",
+    "url": "https://ant.design/",
+    "description": "Enterprise design system with a huge component set.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Arco Design",
+    "url": "https://arco.design/react/en-US/",
+    "description": "ByteDance's enterprise design system.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Semi Design",
+    "url": "https://semi.design/en-US/",
+    "description": "Design system from ByteDance/Douyin with design-to-code tooling.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Blueprint",
+    "url": "https://blueprintjs.com/",
+    "description": "Toolkit for dense desktop-style web apps (Palantir).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Fluent UI React",
+    "url": "https://github.com/microsoft/fluentui",
+    "description": "Microsoft's Fluent 2 design system for React.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Carbon",
+    "url": "https://carbondesignsystem.com/",
+    "description": "IBM's open-source design system.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Primer",
+    "url": "https://primer.style/",
+    "description": "GitHub's design system.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "PrimeReact",
+    "url": "https://primereact.dev/",
+    "description": "80+ components with themes and a designer.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "React Spectrum",
+    "url": "https://react-spectrum.adobe.com/",
+    "description": "Adobe's design system implementation.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Elastic UI",
+    "url": "https://eui.elastic.co/",
+    "description": "Elastic's design system for data-heavy apps.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Radix Themes",
+    "url": "https://www.radix-ui.com/themes",
+    "description": "Pre-styled components on Radix Primitives.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Park UI",
+    "url": "https://park-ui.com/",
+    "description": "Beautiful components built on Ark UI + Panda CSS.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Untitled UI React",
+    "url": "https://www.untitledui.com/react",
+    "description": "Large open React component library matching the Untitled UI Figma kit.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Grommet",
+    "url": "https://v2.grommet.io/",
+    "description": "Accessible, responsive component library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React — Complete component libraries & design systems",
+    "name": "Tremor",
+    "url": "https://www.tremor.so/",
+    "description": "Components for charts and dashboards.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Radix Primitives",
+    "url": "https://www.radix-ui.com/primitives",
+    "description": "Unstyled, accessible React primitives.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Base UI",
+    "url": "https://base-ui.com/",
+    "description": "Unstyled components from the Radix, Floating UI and MUI teams.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "React Aria Components",
+    "url": "https://react-aria.adobe.com/",
+    "description": "Adobe's accessible behaviour + unstyled components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Headless UI",
+    "url": "https://headlessui.com/",
+    "description": "Unstyled components by the Tailwind team (React & Vue).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Ark UI",
+    "url": "https://ark-ui.com/",
+    "description": "Headless components for React, Vue, Solid and Svelte.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Zag.js",
+    "url": "https://zagjs.com/",
+    "description": "Framework-agnostic UI state machines powering Ark UI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Ariakit",
+    "url": "https://ariakit.com/",
+    "description": "Accessible low-level React components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Headless / unstyled primitives",
+    "name": "Floating UI",
+    "url": "https://floating-ui.com/",
+    "description": "Positioning engine for tooltips, popovers and dropdowns.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Tailwind Plus",
+    "url": "https://tailwindcss.com/plus",
+    "description": "Official Tailwind components, blocks and templates.",
+    "tags": [
+      "paid"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "shadcnblocks",
+    "url": "https://www.shadcnblocks.com/",
+    "description": "Hundreds of shadcn blocks for marketing sites and apps.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Tailark",
+    "url": "https://tailark.com/",
+    "description": "Marketing blocks for shadcn/ui.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Launch UI",
+    "url": "https://www.launchuicomponents.com/",
+    "description": "Landing-page components and templates.",
+    "tags": [
+      "freemium",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Blocks.so",
+    "url": "https://blocks.so/",
+    "description": "Free shadcn blocks for apps and dashboards.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Mvpblocks",
+    "url": "https://blocks.mvp-subha.me/",
+    "description": "Ready-made blocks to ship MVPs fast.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Page UI",
+    "url": "https://pageui.shipixen.com/",
+    "description": "Landing-page components for React.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Blocks, sections & templates",
+    "name": "Efferd",
+    "url": "https://efferd.com/",
+    "description": "Blocks and templates for modern sites.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "daisyUI",
+    "url": "https://daisyui.com/",
+    "description": "Most popular Tailwind component plugin; semantic class names, many themes.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Flowbite",
+    "url": "https://flowbite.com/",
+    "description": "Tailwind components with React, Vue, Svelte, Angular ports.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Preline UI",
+    "url": "https://preline.co/",
+    "description": "Large Tailwind component library and plugins.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "HyperUI",
+    "url": "https://www.hyperui.dev/",
+    "description": "Free Tailwind components for apps and marketing.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Uiverse",
+    "url": "https://uiverse.io/",
+    "description": "Community-made HTML/CSS and Tailwind elements — thousands of buttons, loaders, toggles.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Meraki UI",
+    "url": "https://merakiui.com/",
+    "description": "Tailwind components with RTL support.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Float UI",
+    "url": "https://floatui.com/",
+    "description": "Tailwind components and templates.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Mamba UI",
+    "url": "https://mambaui.com/",
+    "description": "Free Tailwind components and templates.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Sailboat UI",
+    "url": "https://sailboatui.com/",
+    "description": "Tailwind components library.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Wind UI",
+    "url": "https://wind-ui.com/",
+    "description": "Tailwind components with accessibility focus.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "FlyonUI",
+    "url": "https://flyonui.com/",
+    "description": "Tailwind component library with semantic classes and JS plugins.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Franken UI",
+    "url": "https://franken-ui.dev/",
+    "description": "HTML-first shadcn-style components (UIkit-based).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Basecoat",
+    "url": "https://basecoatui.com/",
+    "description": "shadcn/ui look with plain HTML + Tailwind, no React.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Pines",
+    "url": "https://devdojo.com/pines",
+    "description": "Alpine.js + Tailwind UI library.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Penguin UI",
+    "url": "https://www.penguinui.com/",
+    "description": "Alpine.js + Tailwind components.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Pico CSS",
+    "url": "https://picocss.com/",
+    "description": "Minimal CSS framework for semantic HTML.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Beer CSS",
+    "url": "https://www.beercss.com/",
+    "description": "Material Design 3 in pure CSS.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Bootstrap",
+    "url": "https://getbootstrap.com/",
+    "description": "The classic HTML/CSS/JS component framework.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Tailwind CSS & plain HTML/CSS (framework-agnostic)",
+    "name": "Bulma",
+    "url": "https://bulma.io/",
+    "description": "Modern CSS framework based on Flexbox.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "shadcn-vue",
+    "url": "https://www.shadcn-vue.com/",
+    "description": "Vue port of shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Inspira UI",
+    "url": "https://inspira-ui.com/",
+    "description": "Animated Vue/Nuxt components (Aceternity + Magic UI style).",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Vue Bits",
+    "url": "https://vue-bits.dev/",
+    "description": "Animated Vue components (React Bits port).",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Nuxt UI",
+    "url": "https://ui.nuxt.com/",
+    "description": "Official Nuxt component library built on Reka UI + Tailwind.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Reka UI",
+    "url": "https://reka-ui.com/",
+    "description": "Headless Vue primitives (formerly Radix Vue).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "PrimeVue",
+    "url": "https://primevue.dev/",
+    "description": "Comprehensive Vue component suite.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Vuetify",
+    "url": "https://vuetifyjs.com/",
+    "description": "Material Design framework for Vue.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Quasar",
+    "url": "https://quasar.dev/",
+    "description": "Vue framework for web, mobile and desktop with many components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Naive UI",
+    "url": "https://www.naiveui.com/",
+    "description": "Fully-typed Vue 3 component library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Element Plus",
+    "url": "https://element-plus.org/",
+    "description": "Vue 3 desktop UI library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Vue & Nuxt",
+    "name": "Ant Design Vue",
+    "url": "https://antdv.com/",
+    "description": "Ant Design for Vue.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "shadcn-svelte",
+    "url": "https://www.shadcn-svelte.com/",
+    "description": "Svelte port of shadcn/ui.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Bits UI",
+    "url": "https://www.bits-ui.com/",
+    "description": "Headless Svelte components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Melt UI",
+    "url": "https://melt-ui.com/",
+    "description": "Svelte headless builders.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Skeleton",
+    "url": "https://www.skeleton.dev/",
+    "description": "Adaptive design system for Svelte and Tailwind.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Flowbite Svelte",
+    "url": "https://flowbite-svelte.com/",
+    "description": "Flowbite components for Svelte.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Svelte Animations",
+    "url": "https://animation-svelte.vercel.app/",
+    "description": "Magic UI / Aceternity-style animated components for Svelte.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Svelte",
+    "name": "Svelte UX",
+    "url": "https://svelte-ux.techniq.dev/",
+    "description": "Large collection of Svelte components and utilities.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "Angular Material",
+    "url": "https://material.angular.dev/",
+    "description": "Official Material Design components and the CDK.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "spartan/ui",
+    "url": "https://www.spartan.ng/",
+    "description": "shadcn-style copy-paste components for Angular.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "Zard UI",
+    "url": "https://zardui.com/",
+    "description": "shadcn/ui-inspired components for Angular.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "PrimeNG",
+    "url": "https://primeng.dev/",
+    "description": "Large Angular component suite.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "NG-ZORRO",
+    "url": "https://ng.ant.design/",
+    "description": "Ant Design for Angular.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "Taiga UI",
+    "url": "https://taiga-ui.dev/",
+    "description": "Rich Angular UI kit.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Angular",
+    "name": "Clarity",
+    "url": "https://clarity.design/",
+    "description": "VMware's design system.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "SolidJS",
+    "name": "Kobalte",
+    "url": "https://kobalte.dev/",
+    "description": "Accessible headless components for Solid.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "SolidJS",
+    "name": "Corvu",
+    "url": "https://corvu.dev/",
+    "description": "Unstyled, accessible Solid primitives.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "SolidJS",
+    "name": "solid-ui",
+    "url": "https://www.solid-ui.com/",
+    "description": "Port of shadcn/ui for Solid.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "SolidJS",
+    "name": "shadcn-solid",
+    "url": "https://shadcn-solid.com/",
+    "description": "Community shadcn/ui port for Solid.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "SolidJS",
+    "name": "SUID",
+    "url": "https://suid.dev/",
+    "description": "Material UI port for Solid.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Web Awesome",
+    "url": "https://webawesome.com/",
+    "description": "Successor to Shoelace — framework-agnostic web components.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Shoelace",
+    "url": "https://shoelace.style/",
+    "description": "Forward-thinking library of web components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Ionic",
+    "url": "https://ionicframework.com/docs/components",
+    "description": "Mobile-first web components for hybrid apps.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Material Web",
+    "url": "https://material-web.dev/",
+    "description": "Google's Material 3 web components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Spectrum Web Components",
+    "url": "https://opensource.adobe.com/spectrum-web-components/",
+    "description": "Adobe Spectrum as web components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Fluent UI Web Components",
+    "url": "https://github.com/microsoft/fluentui/tree/master/packages/web-components",
+    "description": "Microsoft Fluent as web components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Vaadin",
+    "url": "https://vaadin.com/components",
+    "description": "Business-app web components.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Lion",
+    "url": "https://lion.js.org/",
+    "description": "White-label, accessible web components by ING.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Web Components (any framework)",
+    "name": "Wired Elements",
+    "url": "https://wiredjs.com/",
+    "description": "Hand-drawn sketchy web components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "SwiftPieces",
+    "url": "https://swiftpieces.com/",
+    "description": "Single-file animated SwiftUI components (see Featured).",
+    "tags": [
+      "freemium",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "Pow",
+    "url": "https://github.com/EmergeTools/Pow",
+    "description": "Delightful SwiftUI effects and transitions.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "SwiftUIX",
+    "url": "https://github.com/SwiftUIX/SwiftUIX",
+    "description": "Fills the gaps in SwiftUI with extra views and APIs.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "ComponentsKit",
+    "url": "https://github.com/componentskit/ComponentsKit",
+    "description": "Customisable SwiftUI & UIKit component library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "VComponents",
+    "url": "https://github.com/VakhoKontridze/VComponents",
+    "description": "Reusable SwiftUI components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "SwiftUI Catalog",
+    "url": "https://github.com/barbaramartina/swiftuicatalog",
+    "description": "Catalog of SwiftUI components, modifiers and effects.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "Open SwiftUI Animations",
+    "url": "https://github.com/amosgyamfi/open-swiftui-animations",
+    "description": "Pure SwiftUI animation recipes.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "Inferno",
+    "url": "https://github.com/twostraws/Inferno",
+    "description": "Metal shaders for SwiftUI.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "Vortex",
+    "url": "https://github.com/twostraws/Vortex",
+    "description": "High-performance particle effects for SwiftUI.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "Exyte",
+    "url": "https://github.com/exyte",
+    "description": "Many polished SwiftUI libs (PopupView, Chat, ActivityIndicatorView…).",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "ConfettiSwiftUI",
+    "url": "https://github.com/simibac/ConfettiSwiftUI",
+    "description": "Confetti animations.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "iOS — SwiftUI",
+    "name": "SwiftUI Introspect",
+    "url": "https://github.com/siteline/swiftui-introspect",
+    "description": "Access the underlying UIKit/AppKit views.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Material 3 for Compose",
+    "url": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+    "description": "Official Material 3 components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Compose Unstyled",
+    "url": "https://composeunstyled.com/",
+    "description": "Unstyled, accessible building blocks for Compose Multiplatform.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Composables",
+    "url": "https://composables.com/",
+    "description": "Component libraries and tools for Compose (Composables UI, Icons).",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Compose Cupertino",
+    "url": "https://github.com/alexzhirkevich/compose-cupertino",
+    "description": "iOS-style widgets for Compose Multiplatform.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Haze",
+    "url": "https://github.com/chrisbanes/haze",
+    "description": "Glassmorphism / background blur for Compose.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Orbital",
+    "url": "https://github.com/skydoves/Orbital",
+    "description": "Shared-element and multi-layout animations.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Compose Shimmer",
+    "url": "https://github.com/valentinilk/compose-shimmer",
+    "description": "Shimmer loading effect.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Calf",
+    "url": "https://github.com/MohamedRejeb/Calf",
+    "description": "Adaptive Material/Cupertino UI for Compose Multiplatform.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Miuix",
+    "url": "https://github.com/YuKongA/Miuix",
+    "description": "Xiaomi HyperOS-style Compose Multiplatform UI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Android & Kotlin — Jetpack Compose / Compose Multiplatform",
+    "name": "Awesome Jetpack Compose",
+    "url": "https://github.com/jetpack-compose/jetpack-compose-awesome",
+    "description": "Curated list of Compose libraries.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "shadcn_ui (flutter-shadcn-ui)",
+    "url": "https://github.com/nank1ro/flutter-shadcn-ui",
+    "description": "shadcn/ui ported to Flutter.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "shadcn_flutter",
+    "url": "https://github.com/sunarya-thito/shadcn_flutter",
+    "description": "Another shadcn-style suite with animation widgets.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "Forui",
+    "url": "https://forui.dev/",
+    "description": "Minimalistic, shadcn-inspired Flutter widgets.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "flutter_animate",
+    "url": "https://pub.dev/packages/flutter_animate",
+    "description": "Easy, chainable animations for any widget.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "GetWidget",
+    "url": "https://pub.dev/packages/getwidget",
+    "description": "1000+ prebuilt Flutter widgets.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "Mix",
+    "url": "https://fluttermix.com/",
+    "description": "Styling system and design-token toolkit for Flutter.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "fluent_ui",
+    "url": "https://pub.dev/packages/fluent_ui",
+    "description": "Windows Fluent design for Flutter.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "macos_ui",
+    "url": "https://pub.dev/packages/macos_ui",
+    "description": "macOS-style widgets for Flutter.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "Flutter Gems",
+    "url": "https://fluttergems.dev/",
+    "description": "Curated directory of Flutter packages by category.",
+    "tags": [
+      "free"
+    ]
+  },
+  {
+    "section": "Flutter",
+    "name": "Awesome Flutter",
+    "url": "https://github.com/Solido/awesome-flutter",
+    "description": "Curated list of Flutter resources.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "React Native Reusables",
+    "url": "https://reactnativereusables.com/",
+    "description": "shadcn/ui for React Native.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "Tamagui",
+    "url": "https://tamagui.dev/",
+    "description": "Universal UI kit + optimising compiler for RN & web.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "gluestack UI",
+    "url": "https://gluestack.io/",
+    "description": "Copy-paste universal components (NativeBase successor).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "NativeWind",
+    "url": "https://www.nativewind.dev/",
+    "description": "Tailwind CSS for React Native.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "React Native Paper",
+    "url": "https://reactnativepaper.com/",
+    "description": "Material Design for React Native.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "Moti",
+    "url": "https://moti.fyi/",
+    "description": "Declarative animations powered by Reanimated.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "Reanimated",
+    "url": "https://docs.swmansion.com/react-native-reanimated/",
+    "description": "The animation engine for React Native.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "React Native Skia",
+    "url": "https://wcandillon.github.io/react-native-skia/",
+    "description": "High-performance 2D graphics for RN.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "Expo UI",
+    "url": "https://docs.expo.dev/versions/latest/sdk/ui/",
+    "description": "Native SwiftUI and Jetpack Compose components from React Native.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "React Native Elements",
+    "url": "https://reactnativeelements.com/",
+    "description": "Cross-platform UI toolkit.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "UI Kitten",
+    "url": "https://akveo.github.io/react-native-ui-kitten/",
+    "description": "Eva Design System for RN.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "AniUI",
+    "url": "https://github.com/anishlp7/aniui",
+    "description": "shadcn-inspired components for Expo with NativeWind.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "React Native / Expo",
+    "name": "Awesome React Native",
+    "url": "https://github.com/jondot/awesome-react-native",
+    "description": "Curated list of RN resources.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "shadcn-ui (Rust For Web)",
+    "url": "https://github.com/RustForWeb/shadcn-ui",
+    "description": "shadcn/ui ported to Leptos and Yew.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "Dioxus Components",
+    "url": "https://github.com/DioxusLabs/dioxus-components",
+    "description": "Official accessible components for Dioxus.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "Thaw UI",
+    "url": "https://github.com/thaw-ui/thaw",
+    "description": "Fluent-style components for Leptos.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "gpui-component",
+    "url": "https://github.com/longbridge/gpui-kit",
+    "description": "Rich desktop components for GPUI (Zed's UI framework).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "egui",
+    "url": "https://www.egui.rs/",
+    "description": "Immediate-mode GUI for Rust, native and web.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "Iced",
+    "url": "https://iced.rs/",
+    "description": "Cross-platform Elm-inspired GUI library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "Slint",
+    "url": "https://slint.dev/",
+    "description": "Declarative GUI toolkit for embedded, desktop and web.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Rust",
+    "name": "Ratatui",
+    "url": "https://ratatui.rs/",
+    "description": "Terminal UI library and widgets.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "MudBlazor",
+    "url": "https://mudblazor.com/",
+    "description": "Material Design components for Blazor.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "Fluent UI Blazor",
+    "url": "https://www.fluentui-blazor.net/",
+    "description": "Microsoft Fluent components for Blazor.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "Radzen Blazor",
+    "url": "https://blazor.radzen.com/",
+    "description": "90+ free Blazor components.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "Blazorise",
+    "url": "https://blazorise.com/",
+    "description": "Blazor components on multiple CSS frameworks.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "SukiUI",
+    "url": "https://github.com/kikipoulet/SukiUI",
+    "description": "Modern desktop UI theme and controls for Avalonia.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "Semi.Avalonia",
+    "url": "https://github.com/irihitech/Semi.Avalonia",
+    "description": "Semi Design for Avalonia.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "WPF UI",
+    "url": "https://github.com/lepoco/wpfui",
+    "description": "Fluent/Windows 11 controls for WPF.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": "Material Design in XAML",
+    "url": "https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit",
+    "description": "Material Design for WPF.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": ".NET — Blazor, MAUI, Avalonia, WPF",
+    "name": ".NET MAUI Community Toolkit",
+    "url": "https://github.com/CommunityToolkit/Maui",
+    "description": "Extra controls and behaviours for MAUI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "NiceGUI",
+    "url": "https://nicegui.io/",
+    "description": "Python UI framework with Quasar-based components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "Reflex",
+    "url": "https://reflex.dev/",
+    "description": "Full-stack web apps in pure Python with Radix-based components.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "Streamlit Components",
+    "url": "https://streamlit.io/components",
+    "description": "Community component gallery for Streamlit.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "Flet",
+    "url": "https://flet.dev/",
+    "description": "Flutter-powered UI for Python.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "Textual",
+    "url": "https://textual.textualize.io/",
+    "description": "Modern TUI framework with a widget gallery.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Python",
+    "name": "CustomTkinter",
+    "url": "https://github.com/TomSchimansky/CustomTkinter",
+    "description": "Modern-looking Tkinter widgets.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "shadcn-templ (formerly templUI)",
+    "url": "https://shadcn-templ.com/",
+    "description": "shadcn-style components for Go templ.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Fyne",
+    "url": "https://fyne.io/",
+    "description": "Cross-platform Go GUI toolkit.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Bubble Tea / Bubbles",
+    "url": "https://github.com/charmbracelet/bubbles",
+    "description": "TUI components for Go (Charm).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Flux UI",
+    "url": "https://fluxui.dev/",
+    "description": "Official Livewire component library for Laravel.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Filament",
+    "url": "https://filamentphp.com/",
+    "description": "Laravel admin panel & form/table components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Mary UI",
+    "url": "https://mary-ui.com/",
+    "description": "Livewire components on daisyUI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "RubyUI",
+    "url": "https://rubyui.com/",
+    "description": "shadcn-style components for Ruby / Phlex.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Primer ViewComponents",
+    "url": "https://github.com/primer/view_components",
+    "description": "GitHub's Rails ViewComponents.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "SaladUI",
+    "url": "https://salad-storybook.fly.dev/",
+    "description": "shadcn/ui port for Phoenix LiveView.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Go, PHP, Ruby, Elixir (server-rendered)",
+    "name": "Petal Components",
+    "url": "https://petal.build/components",
+    "description": "Tailwind components for Phoenix.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "AI Elements",
+    "url": "https://elements.ai-sdk.dev/",
+    "description": "Vercel's shadcn-based components for AI apps (messages, reasoning, tools).",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "assistant-ui",
+    "url": "https://www.assistant-ui.com/",
+    "description": "React primitives for ChatGPT-style interfaces.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "Prompt Kit",
+    "url": "https://www.prompt-kit.com/",
+    "description": "Components for AI chat and prompt inputs.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "ElevenLabs UI",
+    "url": "https://ui.elevenlabs.io/",
+    "description": "Voice and audio agent components (orbs, waveforms).",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "LiveKit Agents UI",
+    "url": "https://livekit.com/products/agents-ui",
+    "description": "Components for realtime voice/video AI agents.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "CopilotKit",
+    "url": "https://www.copilotkit.ai/",
+    "description": "In-app AI copilot components.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "AI & chat interfaces",
+    "name": "Lobe UI",
+    "url": "https://ui.lobehub.com/",
+    "description": "AI-focused React component library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Recharts",
+    "url": "https://recharts.github.io/",
+    "description": "Composable React charts (powers shadcn charts).",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Nivo",
+    "url": "https://nivo.rocks/",
+    "description": "Rich data-viz components on D3.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "visx",
+    "url": "https://visx.airbnb.tech/",
+    "description": "Low-level visualisation primitives for React.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Apache ECharts",
+    "url": "https://echarts.apache.org/",
+    "description": "Powerful charting library.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Chart.js",
+    "url": "https://www.chartjs.org/",
+    "description": "Simple, flexible JS charts.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Observable Plot",
+    "url": "https://observablehq.com/plot/",
+    "description": "Concise exploratory charts.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Unovis",
+    "url": "https://unovis.dev/",
+    "description": "Framework-agnostic charts and maps.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "EvilCharts",
+    "url": "https://evilcharts.com/",
+    "description": "Animated, styled shadcn chart components.",
+    "tags": [
+      "free",
+      "oss",
+      "copy",
+      "anim"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "Bklit UI",
+    "url": "https://bklit.com/",
+    "description": "Analytics and chart components.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "TanStack Table",
+    "url": "https://tanstack.com/table",
+    "description": "Headless tables and datagrids.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Data, charts & tables",
+    "name": "AG Grid",
+    "url": "https://www.ag-grid.com/",
+    "description": "Feature-rich data grid.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Tiptap UI Components",
+    "url": "https://tiptap.dev/ui-components",
+    "description": "Rich-text editor UI components.",
+    "tags": [
+      "freemium",
+      "copy"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Plate",
+    "url": "https://platejs.org/",
+    "description": "Rich-text editor framework with shadcn UI.",
+    "tags": [
+      "free",
+      "oss",
+      "copy"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "BlockNote",
+    "url": "https://www.blocknotejs.org/",
+    "description": "Notion-style block editor.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Novel",
+    "url": "https://novel.sh/",
+    "description": "Notion-style WYSIWYG editor with AI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "tldraw",
+    "url": "https://tldraw.dev/",
+    "description": "Infinite canvas SDK.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Excalidraw",
+    "url": "https://github.com/excalidraw/excalidraw",
+    "description": "Hand-drawn style whiteboard.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "React Flow",
+    "url": "https://reactflow.dev/",
+    "description": "Node-based editors and diagrams.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Schedule-X",
+    "url": "https://schedule-x.dev/",
+    "description": "Event calendar & scheduler.",
+    "tags": [
+      "freemium",
+      "oss"
+    ]
+  },
+  {
+    "section": "Editors, canvases & niche components",
+    "name": "Liveblocks UI",
+    "url": "https://liveblocks.io/docs/api-reference/liveblocks-react-ui",
+    "description": "Ready-made comments and collaboration UI.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "98.css",
+    "url": "https://jdan.github.io/98.css/",
+    "description": "Windows 98 look in CSS.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "XP.css",
+    "url": "https://botoxparty.github.io/XP.css/",
+    "description": "Windows XP look in CSS.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "7.css",
+    "url": "https://khang-nd.github.io/7.css/",
+    "description": "Windows 7 look in CSS.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "NES.css",
+    "url": "https://nostalgic-css.github.io/NES.css/",
+    "description": "8-bit NES style.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "PaperCSS",
+    "url": "https://www.getpapercss.com/",
+    "description": "Hand-drawn paper look.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "RPGUI",
+    "url": "https://ronenness.github.io/RPGUI/",
+    "description": "RPG game-style UI.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "React95",
+    "url": "https://react95.io/",
+    "description": "Windows 95 components for React.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "Arwes",
+    "url": "https://github.com/arwes/arwes",
+    "description": "Futuristic sci-fi UI framework.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Retro & stylised CSS",
+    "name": "augmented-ui",
+    "url": "https://augmented-ui.com/",
+    "description": "Cyberpunk-style clipped borders in CSS.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "Motion",
+    "url": "https://motion.dev/",
+    "description": "Animation library for React, JS and Vue (formerly Framer Motion).",
+    "tags": [
+      "freemium",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "GSAP",
+    "url": "https://gsap.com/",
+    "description": "Professional-grade JS animation platform, now free.",
+    "tags": [
+      "free",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "Anime.js",
+    "url": "https://animejs.com/",
+    "description": "Lightweight JS animation engine.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "AutoAnimate",
+    "url": "https://auto-animate.formkit.com/",
+    "description": "Zero-config drop-in animations.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "React Spring",
+    "url": "https://www.react-spring.dev/",
+    "description": "Spring-physics animations for React.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "Lottie",
+    "url": "https://lottie.airbnb.tech/",
+    "description": "After Effects animations on web, iOS, Android.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "Rive",
+    "url": "https://rive.app/",
+    "description": "Interactive, state-machine-driven vector animations for every platform.",
+    "tags": [
+      "freemium",
+      "anim"
+    ]
+  },
+  {
+    "section": "Animation & motion engines",
+    "name": "React Three Fiber",
+    "url": "https://r3f.docs.pmnd.rs/",
+    "description": "React renderer for Three.js.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Lucide",
+    "url": "https://lucide.dev/",
+    "description": "Clean, consistent open-source icons.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "lucide-animated",
+    "url": "https://lucide-animated.com/",
+    "description": "Animated Lucide icons.",
+    "tags": [
+      "free",
+      "oss",
+      "anim"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Heroicons",
+    "url": "https://heroicons.com/",
+    "description": "Tailwind team's SVG icons.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Phosphor",
+    "url": "https://phosphoricons.com/",
+    "description": "Flexible icon family with 6 weights.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Tabler Icons",
+    "url": "https://tabler.io/icons",
+    "description": "5000+ free SVG icons.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Hugeicons",
+    "url": "https://hugeicons.com/",
+    "description": "Large icon library.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Iconify",
+    "url": "https://iconify.design/",
+    "description": "One API for 200k+ icons from many sets.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Simple Icons",
+    "url": "https://simpleicons.org/",
+    "description": "Brand SVG icons.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "SVGL",
+    "url": "https://svgl.app/",
+    "description": "Brand logos in SVG.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "SF Symbols",
+    "url": "https://developer.apple.com/sf-symbols/",
+    "description": "Apple's icon system for its platforms.",
+    "tags": [
+      "free"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Material Symbols",
+    "url": "https://fonts.google.com/icons",
+    "description": "Google's variable icon font.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Icons",
+    "name": "Lordicon",
+    "url": "https://lordicon.com/",
+    "description": "Animated icons.",
+    "tags": [
+      "freemium",
+      "anim"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "Component Gallery",
+    "url": "https://component.gallery/",
+    "description": "Components across 90+ real design systems.",
+    "tags": [
+      "free"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "Codrops",
+    "url": "https://tympanus.net/codrops/",
+    "description": "Experimental UI and creative web demos.",
+    "tags": [
+      "free",
+      "anim"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "Mobbin",
+    "url": "https://mobbin.com/",
+    "description": "Library of real mobile and web app screens.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "Refero",
+    "url": "https://refero.design/",
+    "description": "Searchable reference of real product UI.",
+    "tags": [
+      "freemium"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "Recent (formerly Godly)",
+    "url": "https://recent.design/",
+    "description": "Curated web design inspiration.",
+    "tags": [
+      "free"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "awesome-react-components",
+    "url": "https://github.com/brillout/awesome-react-components",
+    "description": "Curated React components list.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "awesome-vue",
+    "url": "https://github.com/vuejs/awesome-vue",
+    "description": "Curated Vue list.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "awesome-svelte",
+    "url": "https://github.com/TheComputerM/awesome-svelte",
+    "description": "Curated Svelte list.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "awesome-angular",
+    "url": "https://github.com/PatrickJS/awesome-angular",
+    "description": "Curated Angular list.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  },
+  {
+    "section": "Inspiration, galleries & other awesome lists",
+    "name": "awesome-ui-libraries",
+    "url": "https://github.com/dalisoft/awesome-ui-libraries",
+    "description": "Curated UI libraries across frameworks.",
+    "tags": [
+      "free",
+      "oss"
+    ]
+  }
+]
