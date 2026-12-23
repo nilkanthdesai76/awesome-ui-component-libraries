@@ -1,6 +1,6 @@
 # Awesome UI Component Libraries [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> **Curated list of 303 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.**
+> **Curated list of 304 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.**
 
 🔎 **Searchable website:** [nilkanthdesai76.github.io/awesome-ui-component-libraries](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/) · 🤖 **For AI assistants:** [llms.txt](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/llms.txt) · 📦 **JSON:** [data/libraries.json](data/libraries.json)
 
@@ -63,7 +63,7 @@ Whether you need **animated React components**, a **shadcn/ui alternative for Vu
 - [SolidJS](#solidjs) (5)
 - [Web Components (any framework)](#web-components-any-framework) (9)
 - [iOS — SwiftUI](#ios--swiftui) (12)
-- [Android & Kotlin — Jetpack Compose / Compose Multiplatform](#android--kotlin--jetpack-compose--compose-multiplatform) (10)
+- [Android & Kotlin — Jetpack Compose / Compose Multiplatform](#android--kotlin--jetpack-compose--compose-multiplatform) (11)
 - [Flutter](#flutter) (10)
 - [React Native / Expo](#react-native--expo) (13)
 - [Rust](#rust) (8)
@@ -327,6 +327,7 @@ Whether you need **animated React components**, a **shadcn/ui alternative for Vu
 - [Calf](https://github.com/MohamedRejeb/Calf) — Adaptive Material/Cupertino UI for Compose Multiplatform. 🆓 📖
 - [Miuix](https://github.com/YuKongA/Miuix) — Xiaomi HyperOS-style Compose Multiplatform UI. 🆓 📖
 - [Awesome Jetpack Compose](https://github.com/jetpack-compose/jetpack-compose-awesome) — Curated list of Compose libraries. 🆓 📖
+- [Kui](https://kui.tszones.com) — Compose Multiplatform components copied into your project as Kotlin source by one command, without Material. 🆓 📖 📋
 
 <sub>[Browse Jetpack Compose component libraries on the website →](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/jetpack-compose/)</sub>
 
