@@ -1,6 +1,6 @@
 # Awesome UI Component Libraries
 
-> Curated list of 303 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.
+> Curated list of 304 UI component libraries, animated components, shadcn/ui alternatives and design systems for React, Vue, Svelte, Angular, SolidJS, Web Components, SwiftUI, Jetpack Compose, Flutter, React Native, Rust, .NET, Python, Go, PHP, Ruby and Elixir. Free, open-source and copy-paste options, checked 2026-12-02.
 
 Maintained on GitHub: https://github.com/nilkanthdesai76/awesome-ui-component-libraries. Machine-readable data: https://nilkanthdesai76.github.io/awesome-ui-component-libraries/libraries.json. Full list in one file: https://nilkanthdesai76.github.io/awesome-ui-component-libraries/llms-full.txt.
 
@@ -21,7 +21,7 @@ Badges: free, freemium (free + paid Pro), paid, oss (open source), copy (copy-pa
 - [SolidJS](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/solidjs/): 5 SolidJS component libraries; top picks: Kobalte, solid-ui
 - [Web Components (any framework)](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/web-components/): 9 Web Components libraries; top picks: Web Awesome, Shoelace, Ionic
 - [iOS — SwiftUI](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/swiftui/): 12 SwiftUI component libraries; top picks: SwiftPieces, Pow, SwiftUIX, ComponentsKit
-- [Android & Kotlin — Jetpack Compose / Compose Multiplatform](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/jetpack-compose/): 10 Jetpack Compose component libraries; top picks: Material 3 for Compose, Compose Unstyled, Compose Cupertino, Haze
+- [Android & Kotlin — Jetpack Compose / Compose Multiplatform](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/jetpack-compose/): 11 Jetpack Compose component libraries; top picks: Material 3 for Compose, Compose Unstyled, Compose Cupertino, Haze
 - [Flutter](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/flutter/): 10 Flutter UI component libraries; top picks: shadcn_ui (flutter-shadcn-ui), Forui, flutter_animate
 - [React Native / Expo](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/react-native/): 13 React Native UI component libraries; top picks: React Native Reusables, Tamagui, gluestack UI, Moti
 - [Rust](https://nilkanthdesai76.github.io/awesome-ui-component-libraries/rust/): 8 Rust UI component libraries; top picks: shadcn-ui (Rust For Web), Dioxus Components, egui, Slint

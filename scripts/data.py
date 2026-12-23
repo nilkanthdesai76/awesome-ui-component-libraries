@@ -224,6 +224,7 @@ S("Android & Kotlin — Jetpack Compose / Compose Multiplatform", [
 ("Calf","https://github.com/MohamedRejeb/Calf","Adaptive Material/Cupertino UI for Compose Multiplatform.","free oss"),
 ("Miuix","https://github.com/YuKongA/Miuix","Xiaomi HyperOS-style Compose Multiplatform UI.","free oss"),
 ("Awesome Jetpack Compose","https://github.com/jetpack-compose/jetpack-compose-awesome","Curated list of Compose libraries.","free oss"),
+("Kui","https://kui.tszones.com","Compose Multiplatform components copied into your project as Kotlin source by one command, without Material.","free oss copy"),
 ])
 
 S("Flutter", [
